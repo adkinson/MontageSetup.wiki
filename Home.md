@@ -10,7 +10,7 @@ MontageSetup was developed to streamline the channel configuration process of Bl
 
 Start an instance of the application by typing ‘MontageSetup’ into the MATLAB command window. You may first need to check whether the repository has been added to the MATLAB paths.
 
-On startup, the application shows a panel on inputs and buttons on the left and a table to the right.
+On startup, the application shows a panel of inputs and buttons on the left and a table to the right.
 
 ![MontageSetupWindow](https://github.com/adkinson/MontageSetup/blob/main/docs/MontageSetupMainScreen.PNG.png)
 
